@@ -108,7 +108,7 @@
         cell.setAttribute('aria-label', 'Open photo ' + n);
         var img = new Image();
         img.loading = 'lazy'; img.alt = 'Prakhar and Kaushiki – special moment ' + n;
-        img.src = 'assets/photos/photo-' + num + '.webp';
+        img.src = 'photo-' + num + '.webp';
         img.onerror = function () { this.onerror = null; this.src = placeholder(this.dataset.n); };
         img.dataset.n = n;
         cell.appendChild(img);
